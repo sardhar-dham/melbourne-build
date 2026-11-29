@@ -1,0 +1,1 @@
+import{i as a,j as i}from"./entry.09fd9894.js";const s=a("thumbnail",{state:()=>({data:[]}),actions:{fetchData:async function(){if(!this.data.length){const t=await i.get("thumbnail");if(!t.data)throw new Error("Failed to fetch data");this.data=t.data,this.error=null}}}});export{s as u};

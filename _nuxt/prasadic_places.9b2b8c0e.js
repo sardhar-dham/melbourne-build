@@ -1,0 +1,1 @@
+import{i as t,j as s}from"./entry.09fd9894.js";const i=t("prasadic_places",{state:()=>({data:[]}),actions:{fetchData:async function(){if(!this.data.length){const a=await s.get("prasadic_places");if(!a.data)throw new Error("Failed to fetch data");this.data=a.data,this.error=null}}}});export{i as u};

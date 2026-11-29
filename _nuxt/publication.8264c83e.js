@@ -1,1 +1,0 @@
-import{i as a,j as i}from"./entry.b825cc30.js";const e=a("publication",{state:()=>({data:[]}),actions:{fetchData:async function(){if(!this.data.length){const t=await i.get("publication");if(!t.data)throw new Error("Failed to fetch data");this.data=t.data,this.error=null}}}});export{e as u};

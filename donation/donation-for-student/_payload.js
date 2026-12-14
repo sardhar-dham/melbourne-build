@@ -1,1 +1,1 @@
-export default {data:{},prerenderedAt:1795958325581}
+export default {data:{},prerenderedAt:1797269592067}
